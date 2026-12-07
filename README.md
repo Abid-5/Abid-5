@@ -2,6 +2,7 @@
 
 Software Engineering graduate from IUT, currently focused on **mobile & full-stack TypeScript development** (React Native, Expo, Next.js) and practical local-AI tooling.
 
+- **Portfolio:** [abidshahriar.me](https://abidshahriar.me)
 - **Current focus:** Building cross-platform mobile apps with React Native + Expo
 - **Featured work:**
   - [the-registrar](https://github.com/Abid-5/the-registrar) — Playable 3D browser satire in Three.js & TypeScript
